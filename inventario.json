@@ -1,0 +1,54 @@
+{
+    "productos": {
+        "1": {
+            "nombre": "TNT",
+            "proveedor": "ACME"
+        },
+        "2": {
+            "nombre": "Cohetes",
+            "proveedor": "NASA"
+        }
+    },
+    "inventario": {
+        "1": {
+            "norte": 80,
+            "centro": 20,
+            "oriente": 0
+        },
+        "2": {
+            "norte": 0,
+            "centro": 100,
+            "oriente": 0
+        }
+    },
+    "historial": [
+        {
+            "cod_producto": "1",
+            "bodega": "norte",
+            "tipo": "Entrada",
+            "cantidad": 100,
+            "descripcion": "explosivo"
+        },
+        {
+            "cod_producto": "1",
+            "bodega": "norte",
+            "tipo": "Salida",
+            "cantidad": 20,
+            "descripcion": "se retiran 20 explosivos TNT"
+        },
+        {
+            "cod_producto": "1",
+            "bodega": "centro",
+            "tipo": "Entrada",
+            "cantidad": 20,
+            "descripcion": "7"
+        },
+        {
+            "cod_producto": "2",
+            "bodega": "centro",
+            "tipo": "Entrada",
+            "cantidad": 100,
+            "descripcion": "Artefacto explosivo teledirijido"
+        }
+    ]
+}
